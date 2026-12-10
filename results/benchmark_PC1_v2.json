@@ -1,0 +1,336 @@
+{
+  "host": "PC1_RTX3060_12GB",
+  "version": "v2",
+  "summary": [
+    {
+      "Host": "PC1_RTX3060_12GB",
+      "Model": "qwen3:8b",
+      "Processor": "100% GPU",
+      "Warmup_sec": 339.26,
+      "Schema_Validity_pct": 83.3,
+      "Field_Accuracy_pct": 86.1,
+      "Warm_Avg_Latency_sec": 307.07,
+      "Throughput_tok_s": 1.04
+    },
+    {
+      "Host": "PC1_RTX3060_12GB",
+      "Model": "gemma3:12b",
+      "Processor": "100% GPU",
+      "Warmup_sec": 518.07,
+      "Schema_Validity_pct": 100.0,
+      "Field_Accuracy_pct": 94.4,
+      "Warm_Avg_Latency_sec": 2.21,
+      "Throughput_tok_s": 29.13
+    },
+    {
+      "Host": "PC1_RTX3060_12GB",
+      "Model": "qwen2.5:14b",
+      "Processor": "100% GPU",
+      "Warmup_sec": 451.25,
+      "Schema_Validity_pct": 100.0,
+      "Field_Accuracy_pct": 100.0,
+      "Warm_Avg_Latency_sec": 1.99,
+      "Throughput_tok_s": 30.77
+    }
+  ],
+  "details": [
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen3:8b",
+      "id": 1,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 7.23,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "ноутбук ThinkPad T14",
+        "quantity": 4,
+        "duration_months": null,
+        "budget": 4800.0,
+        "currency": "EUR",
+        "is_urgent": true
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen3:8b",
+      "id": 2,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 6.94,
+      "predicted": {
+        "category": "software_license",
+        "item_name": "JetBrains All Products Pack",
+        "quantity": 12,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen3:8b",
+      "id": 3,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 8.34,
+      "predicted": {
+        "category": "maintenance",
+        "item_name": "МФУ",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen3:8b",
+      "id": 4,
+      "status": "ERR: APITimeoutError",
+      "field_score": "1/6",
+      "latency_sec": 1805.39,
+      "predicted": {}
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen3:8b",
+      "id": 5,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 7.76,
+      "predicted": {
+        "category": "cloud_infra",
+        "item_name": "подписка на облачный сервер GPU",
+        "quantity": 1,
+        "duration_months": 3,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen3:8b",
+      "id": 6,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 6.78,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "коммутатор",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": 950.0,
+        "currency": "USD",
+        "is_urgent": true
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "gemma3:12b",
+      "id": 1,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 2.64,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "ноут ThinkPad T14",
+        "quantity": 4,
+        "duration_months": null,
+        "budget": 4800.0,
+        "currency": "EUR",
+        "is_urgent": true
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "gemma3:12b",
+      "id": 2,
+      "status": "OK",
+      "field_score": "5/6",
+      "latency_sec": 2.31,
+      "predicted": {
+        "category": "software_license",
+        "item_name": "JetBrains All Products Pack",
+        "quantity": 12,
+        "duration_months": 12,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "gemma3:12b",
+      "id": 3,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 1.69,
+      "predicted": {
+        "category": "maintenance",
+        "item_name": "МФУ",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "gemma3:12b",
+      "id": 4,
+      "status": "OK",
+      "field_score": "5/6",
+      "latency_sec": 2.45,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "мониторы Dell 27 4K",
+        "quantity": 2,
+        "duration_months": null,
+        "budget": 1100.0,
+        "currency": "EUR",
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "gemma3:12b",
+      "id": 5,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 1.82,
+      "predicted": {
+        "category": "cloud_infra",
+        "item_name": "облачный сервер GPU",
+        "quantity": 1,
+        "duration_months": 3,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "gemma3:12b",
+      "id": 6,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 2.34,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "коммутатор",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": 950.0,
+        "currency": "USD",
+        "is_urgent": true
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen2.5:14b",
+      "id": 1,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 2.41,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "ноуты ThinkPad T14",
+        "quantity": 4,
+        "duration_months": null,
+        "budget": 4800.0,
+        "currency": "EUR",
+        "is_urgent": true
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen2.5:14b",
+      "id": 2,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 1.82,
+      "predicted": {
+        "category": "software_license",
+        "item_name": "JetBrains All Products Pack",
+        "quantity": 12,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen2.5:14b",
+      "id": 3,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 1.7,
+      "predicted": {
+        "category": "maintenance",
+        "item_name": "МФУ",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen2.5:14b",
+      "id": 4,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 2.3,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "мониторы Dell 27 4K + док-станции",
+        "quantity": 4,
+        "duration_months": null,
+        "budget": 1100.0,
+        "currency": "EUR",
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen2.5:14b",
+      "id": 5,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 1.88,
+      "predicted": {
+        "category": "cloud_infra",
+        "item_name": "облачный сервер GPU",
+        "quantity": 1,
+        "duration_months": 3,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC1_RTX3060_12GB",
+      "model": "qwen2.5:14b",
+      "id": 6,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 1.85,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "коммутатор",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": 950.0,
+        "currency": "USD",
+        "is_urgent": true
+      }
+    }
+  ]
+}
