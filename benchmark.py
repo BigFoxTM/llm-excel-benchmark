@@ -9,12 +9,12 @@ import pandas as pd
 from openai import OpenAI
 from pydantic import BaseModel, Field, ValidationError
 
-ROOT_DIR = Path(r"C:\Users\L_enovo\Desktop\project\llm-excel-benchmark")
+ROOT_DIR = Path(r"D:\EconTask")
 RESULTS_DIR = ROOT_DIR / "results"
-HOST_PROFILE = "PC2_Ryzen7_8845H_32GB"
-RUN_TAG = "PC2_v2"
+HOST_PROFILE = "PC1_RTX3060_12GB"
+RUN_TAG = "PC1_v2"
 
-TARGET_MODELS = ["qwen2:5:7b", "qwen2.5:3b", "llama3.1:8b"]
+TARGET_MODELS = ["qwen3:8b", "gemma3:12b", "qwen2.5:14b"]
 
 
 class RequestRecordV2(BaseModel):
