@@ -4,33 +4,145 @@
   "summary": [
     {
       "Host": "PC2_Ryzen7_8845H_32GB",
+      "Model": "qwen2.5:7b",
+      "Processor": "100% CPU",
+      "Warmup_sec": 6.03,
+      "Schema_Validity_pct": 100.0,
+      "Field_Accuracy_pct": 91.7,
+      "Warm_Avg_Latency_sec": 6.79,
+      "Throughput_tok_s": 8.72
+    },
+    {
+      "Host": "PC2_Ryzen7_8845H_32GB",
       "Model": "qwen2.5:3b",
       "Processor": "100% CPU",
-      "Warmup_sec": 4.72,
+      "Warmup_sec": 2.67,
       "Schema_Validity_pct": 100.0,
       "Field_Accuracy_pct": 94.4,
-      "Warm_Avg_Latency_sec": 3.35,
-      "Throughput_tok_s": 18.12
+      "Warm_Avg_Latency_sec": 3.25,
+      "Throughput_tok_s": 18.69
     },
     {
       "Host": "PC2_Ryzen7_8845H_32GB",
       "Model": "llama3.1:8b",
       "Processor": "100% CPU",
-      "Warmup_sec": 6.13,
+      "Warmup_sec": 4.35,
       "Schema_Validity_pct": 100.0,
       "Field_Accuracy_pct": 94.4,
-      "Warm_Avg_Latency_sec": 7.18,
-      "Throughput_tok_s": 8.1
+      "Warm_Avg_Latency_sec": 7.24,
+      "Throughput_tok_s": 8.04
     }
   ],
   "details": [
+    {
+      "host": "PC2_Ryzen7_8845H_32GB",
+      "model": "qwen2.5:7b",
+      "id": 1,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 12.29,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "ноутбуки ThinkPad T14",
+        "quantity": 4,
+        "duration_months": null,
+        "budget": 4800.0,
+        "currency": "EUR",
+        "is_urgent": true
+      }
+    },
+    {
+      "host": "PC2_Ryzen7_8845H_32GB",
+      "model": "qwen2.5:7b",
+      "id": 2,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 5.85,
+      "predicted": {
+        "category": "software_license",
+        "item_name": "JetBrains All Products Pack",
+        "quantity": 12,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC2_Ryzen7_8845H_32GB",
+      "model": "qwen2.5:7b",
+      "id": 3,
+      "status": "OK",
+      "field_score": "6/6",
+      "latency_sec": 5.37,
+      "predicted": {
+        "category": "maintenance",
+        "item_name": "МФУ",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC2_Ryzen7_8845H_32GB",
+      "model": "qwen2.5:7b",
+      "id": 4,
+      "status": "OK",
+      "field_score": "5/6",
+      "latency_sec": 5.98,
+      "predicted": {
+        "category": "hardware",
+        "item_name": "мониторы",
+        "quantity": 2,
+        "duration_months": null,
+        "budget": 1100.0,
+        "currency": "EUR",
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC2_Ryzen7_8845H_32GB",
+      "model": "qwen2.5:7b",
+      "id": 5,
+      "status": "OK",
+      "field_score": "5/6",
+      "latency_sec": 5.64,
+      "predicted": {
+        "category": "cloud_infra",
+        "item_name": "облачный сервер GPU",
+        "quantity": null,
+        "duration_months": 3,
+        "budget": null,
+        "currency": null,
+        "is_urgent": false
+      }
+    },
+    {
+      "host": "PC2_Ryzen7_8845H_32GB",
+      "model": "qwen2.5:7b",
+      "id": 6,
+      "status": "OK",
+      "field_score": "5/6",
+      "latency_sec": 5.59,
+      "predicted": {
+        "category": "maintenance",
+        "item_name": "коммутатор",
+        "quantity": 1,
+        "duration_months": null,
+        "budget": 950.0,
+        "currency": "USD",
+        "is_urgent": true
+      }
+    },
     {
       "host": "PC2_Ryzen7_8845H_32GB",
       "model": "qwen2.5:3b",
       "id": 1,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 5.65,
+      "latency_sec": 5.54,
       "predicted": {
         "category": "hardware",
         "item_name": "ноутбуки ThinkPad T14",
@@ -47,7 +159,7 @@
       "id": 2,
       "status": "OK",
       "field_score": "5/6",
-      "latency_sec": 3.04,
+      "latency_sec": 2.79,
       "predicted": {
         "category": "software_license",
         "item_name": "JetBrains All Products Pack",
@@ -64,7 +176,7 @@
       "id": 3,
       "status": "OK",
       "field_score": "5/6",
-      "latency_sec": 2.59,
+      "latency_sec": 2.57,
       "predicted": {
         "category": "maintenance",
         "item_name": "МФУ",
@@ -81,7 +193,7 @@
       "id": 4,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 3.6,
+      "latency_sec": 3.35,
       "predicted": {
         "category": "hardware",
         "item_name": "монитор Dell 27 4K + док-станция",
@@ -98,7 +210,7 @@
       "id": 5,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 2.54,
+      "latency_sec": 2.53,
       "predicted": {
         "category": "cloud_infra",
         "item_name": "GPU",
@@ -115,7 +227,7 @@
       "id": 6,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 2.66,
+      "latency_sec": 2.69,
       "predicted": {
         "category": "hardware",
         "item_name": "коммутатор",
@@ -132,7 +244,7 @@
       "id": 1,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 12.29,
+      "latency_sec": 12.48,
       "predicted": {
         "category": "hardware",
         "item_name": "ThinkPad T14",
@@ -149,7 +261,7 @@
       "id": 2,
       "status": "OK",
       "field_score": "5/6",
-      "latency_sec": 6.17,
+      "latency_sec": 6.18,
       "predicted": {
         "category": "software_license",
         "item_name": "JetBrains All Products Pack",
@@ -166,7 +278,7 @@
       "id": 3,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 5.76,
+      "latency_sec": 5.8,
       "predicted": {
         "category": "maintenance",
         "item_name": "МФУ",
@@ -183,7 +295,7 @@
       "id": 4,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 7.18,
+      "latency_sec": 7.23,
       "predicted": {
         "category": "hardware",
         "item_name": "мониторы Dell 27 4K + док-станции",
@@ -200,7 +312,7 @@
       "id": 5,
       "status": "OK",
       "field_score": "5/6",
-      "latency_sec": 5.7,
+      "latency_sec": 5.68,
       "predicted": {
         "category": "cloud_infra",
         "item_name": "подписка на облачный сервер GPU",
@@ -217,7 +329,7 @@
       "id": 6,
       "status": "OK",
       "field_score": "6/6",
-      "latency_sec": 6.01,
+      "latency_sec": 6.05,
       "predicted": {
         "category": "hardware",
         "item_name": "коммутатор",
